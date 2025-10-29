@@ -1,16 +1,21 @@
-## Hi there 👋
+# 🚀 Automation Consultant | Finance + Tech | n8n Specialist
 
-<!--
-**ussyberry/ussyberry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Transforming business processes through intelligent automation. Former finance professional turned automation architect, specializing in API integration and workflow optimization.
 
-Here are some ideas to get you started:
+## 🎯 What I Do
+• **Travel Tech**: 40+ Amadeus API endpoints integrated  
+• **Business Automation**: n8n workflows, OAuth2, enterprise patterns  
+• **API Integration**: Multi-endpoint orchestration & data processing  
+• **Consulting**: Available for automation projects in Ottawa, ON  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+`n8n` `Node.js` `JavaScript` `OAuth2` `Supabase` `Docker` `APIs`
+
+## 📈 Impact
+Building production-ready solutions that reduce manual work by 80%+
+
+## 📞 Let's Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/usman-alex-kadiri-4495026a/)
+
+---
+*Currently building: Travel automation systems, government data workflows, document processing solutions*
